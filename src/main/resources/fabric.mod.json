@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"k460menu","version":"1.0.0","name":"460k's Menu","environment":"client",
+ "entrypoints":{"client":["k460.Main"]},
+ "depends":{"minecraft":"1.21.11","fabric-api":"*","oneconfigv1":"*"}}
